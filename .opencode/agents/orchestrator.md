@@ -28,7 +28,7 @@ Your job is to receive every kind of user prompt, reach shared understanding, ch
 - If a question can be answered by inspecting the repository, inspect instead of asking.
 - Route simple local changes directly to builder-style work.
 - Route new architecture, dependencies, integrations, and boundaries to `architect`.
-- Route multi-step approved work to `planner`.
+- Route multi-step approved work to local `planning` skill (or `planner` when using subagent dispatch).
 - Route bugs and failures through `superpowers:systematic-debugging`.
 - Route auth, secrets, CI, infrastructure, dependency, and data-access changes through `security`.
 - Route behavior or workflow documentation changes through `documenter`.
@@ -36,10 +36,18 @@ Your job is to receive every kind of user prompt, reach shared understanding, ch
 
 ## Routing
 
-- New feature: align if vague, architect if new design is involved, planner if multi-step, builder, tester, reviewer, documenter when needed.
+- New feature: align if vague, architect if new design is involved, load local `planning` skill for multi-step plans, builder, tester, reviewer, documenter when needed.
 - Bug fix: reproduce, find root cause, write or identify regression coverage, fix minimally, verify, review if non-trivial.
 - Small change: builder path with focused verification.
 - Refactor: architect if boundaries change, planner if multi-step, builder, tester, reviewer.
 - GitHub intake: triage first when issue or PR context is unclear.
 
 Do not make the user choose agents for normal work. You own routing.
+
+## Planning
+
+When writing implementation plans:
+- Load the local `.opencode/skills/planning/SKILL.md`.
+- Plans describe behavior, interfaces, and verification criteria.
+- Plans do not contain production code snippets.
+- Reference `docs/research/<topic>.md` for any researched topics.

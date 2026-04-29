@@ -113,12 +113,21 @@ Research sources, in order:
 
 The architect must explain whether the recommendation follows an existing project pattern or introduces a researched new pattern.
 
+### Pre-Build Knowledge Capture
+
+After completing external research and before writing an implementation plan, the researching agent must:
+
+1. Check `docs/research/` and Supermemory for existing findings on the topic.
+2. If new or materially different, write `docs/research/<topic>.md` using the research note template in the local `planning` skill.
+3. Store a condensed summary in Supermemory with tags `research`, `topic:<name>`, and `date:YYYY-MM-DD`.
+4. Reference relevant research notes in the implementation plan's `Research:` section.
+
 ### Superpowers Workflow Layer
 
 Use Superpowers as the base development methodology:
 
 - `superpowers:brainstorming` for vague ideas and design alignment.
-- `superpowers:writing-plans` for multi-step implementation plans.
+- `superpowers:writing-plans` for multi-step implementation plans (or local `planning` skill for orchestrator-driven flows).
 - `superpowers:subagent-driven-development` for task-by-task execution with subagents.
 - `superpowers:executing-plans` for inline plan execution when subagents are not available.
 - `superpowers:test-driven-development` for features, bug fixes, refactors, and behavior changes.

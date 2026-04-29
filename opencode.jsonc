@@ -55,6 +55,10 @@
     ]
   },
 
+  "skills": {
+    "installed": []
+  },
+
   "compaction": {
     "auto": true,
     "prune": true,

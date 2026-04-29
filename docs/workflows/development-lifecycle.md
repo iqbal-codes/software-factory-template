@@ -10,6 +10,8 @@ Use `planner` with `superpowers:writing-plans`.
 
 ## Implementation
 
+Before implementation, check `opencode.jsonc` for relevant skills. Discover and install if missing. When delegating, pass skill list to subagents.
+
 Use `builder` with `superpowers:test-driven-development` for behavior changes.
 
 ## Bugs

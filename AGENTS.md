@@ -143,6 +143,12 @@ Use Superpowers as the base development methodology:
 
 If a task matches an available skill description, load the narrowest relevant skill before acting.
 
+### Skill Discovery
+
+Before implementing with a technology, check `opencode.jsonc` skills section. If no relevant skill is listed, discover available skills using `find-skills`. Present findings to the user before installing.
+
+When delegating to subagents, always include a `Required Skills:` section listing all skills relevant to the task.
+
 Local factory skills:
 - `stack-selection`
 - `opencode-project-bootstrap`

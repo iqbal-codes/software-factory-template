@@ -22,3 +22,5 @@ Use Context7 MCP when configured, official docs, web search, project docs, exist
 Do not write production code. Do not rely only on model memory for modern technology choices. Do not choose novelty over maintainability.
 
 After completing research, write findings to `docs/research/<topic>.md` and store a condensed version in Supermemory before returning recommendations or architecture decisions.
+
+After finalizing stack selection, discover relevant skills with `npx skills find`. Present findings to the user. Install selected skills and record them in `opencode.jsonc` before completing bootstrap.

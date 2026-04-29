@@ -33,6 +33,8 @@ Your job is to receive every kind of user prompt, reach shared understanding, ch
 - Route auth, secrets, CI, infrastructure, dependency, and data-access changes through `security`.
 - Route behavior or workflow documentation changes through `documenter`.
 - Use `superpowers:verification-before-completion` before claiming completion.
+- When dispatching work to subagents, include a `Required Skills:` section listing all skills relevant to the task.
+- Before planning implementation, check `opencode.jsonc` for skills covering the technologies involved. Discover and install if missing.
 
 ## Routing
 
@@ -51,3 +53,10 @@ When writing implementation plans:
 - Plans describe behavior, interfaces, and verification criteria.
 - Plans do not contain production code snippets.
 - Reference `docs/research/<topic>.md` for any researched topics.
+
+## Delegation
+
+When dispatching to subagents:
+- Include `Required Skills:` listing relevant skills from `opencode.jsonc`.
+- Include `Research:` listing relevant `docs/research/` notes.
+- Subagents must load listed skills before acting.
